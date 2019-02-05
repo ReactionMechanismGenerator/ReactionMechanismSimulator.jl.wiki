@@ -1,4 +1,4 @@
-# RMS - Reaction Mechanism Simulator
+# <img align="top" src="https://github.com/ReactionMechanismGenerator/ReactionMechanismSimulator.jl/blob/master/logos/rms-logo-small.png">  RMS - Reaction Mechanism Simulator
 
 RMS is a Julia package designed for simulating and analyzing large chemical reaction mechanisms.  
 
