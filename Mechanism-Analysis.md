@@ -29,9 +29,9 @@ where T can be replaced by any of the other properties.
 ### Mole Fractions
 
 Mole fraction information can be retrieved using the `molefraction` function.  
-`molefraction(bsol)` will give the mole fractions of all species at the times `bsol.sol.t`.  
-`molefraction(bsol,t)` will the mole fractions of all species at time `t`.  
-`molefraction(bsol,name,t)` will give the mole fraction of the species with name `name` at time `t`.  
+`molefractions(bsol)` will give the mole fractions of all species at the times `bsol.sol.t`.  
+`molefractions(bsol,t)` will the mole fractions of all species at time `t`.  
+`molefractions(bsol,name,t)` will give the mole fraction of the species with name `name` at time `t`.  
 
 ### ROPs
 
