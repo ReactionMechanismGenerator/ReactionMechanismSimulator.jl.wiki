@@ -81,3 +81,6 @@ sol = solve(react.ode,CVODE_BDF(),abstol=1e-20,reltol=1e-12)
 ```
 
 In general CVODE_BDF tends to work well on these problems.  
+
+
+## Saving a Solution Object
