@@ -91,4 +91,23 @@ The user may wish to save the `sol` object from above or the `bsol` object obtai
 bsol = Simulation(sol, domain)
 ```
 
-Saving the data to a Julia data structure ([JLD2](https://github.com/JuliaIO/JLD2.jl)) seems to work well.
+Saving the data to a Julia data structure ([JLD2](https://github.com/JuliaIO/JLD2.jl)) seems to work well. Once the `JLD2` package has been downloaded, data can be saved using the following commands:
+
+```
+using JLD2, FileIO
+save("<file_name>.jld2", "bsol_saved", bsol)
+```
+
+The data can be read back into Julia as a dictionary, and the desired data can be accessed using its corresponding key:
+
+```
+d = load("<file_name>.jld2")
+bsol_loaded = d["bsol_saved"]
+```
+
+Since the data is saved in HDF5 format, it can also be read into Python as follows:
+
+```
+import h5py
+f = h5py.File("<file_name", "r")
+```
