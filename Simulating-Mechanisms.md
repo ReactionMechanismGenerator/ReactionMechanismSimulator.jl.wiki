@@ -91,4 +91,4 @@ The user may wish to save the `sol` object from above or the `bsol` object obtai
 bsol = Simulation(sol, domain)
 ```
 
-Saving the data to a Julia data structure (JLD2) https://github.com/JuliaIO/JLD2.jl seems to work well.
+Saving the data to a Julia data structure ([JLD2](https://github.com/JuliaIO/JLD2.jl)) seems to work well.
