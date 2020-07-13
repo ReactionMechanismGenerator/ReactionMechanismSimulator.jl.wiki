@@ -31,7 +31,7 @@ Pkg.add("PyCall")                              # Install PyCall.jl; Conda.jl wil
 ENV["CONDA_JL_HOME"] = PATH_TO_YOUR_CONDA_ENV  # Replace the `PATH_TO_YOUR_CONDA_ENV` to the quoted path
 Pkg.build("Conda")                             # Allows you to use a pre-existing Conda installation
 ENV["PYTHON"] = PATH_TO_YOUR_PYTHON            # Replace the `PATH_TO_YOUR_Python` to the other quoted path
-Pkg.build("PyCall").                           # Allows you to use non-PyCall-default Python
+Pkg.build("PyCall")                            # Allows you to use non-PyCall-default Python
 ```
 ## Install ODE solver
 Besides, you need to install `DifferentialEquations.jl`. following the above, run:
