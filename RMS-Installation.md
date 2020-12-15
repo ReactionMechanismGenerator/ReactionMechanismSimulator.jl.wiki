@@ -20,6 +20,12 @@ PATH_TO_YOUR_CONDA_ENV = "/Users/USER_NAME/anaconda3/envs/rmg_env/"
 PATH_TO_YOUR_PYTHON = "/home/USER_NAME/anaconda3/envs/rmg_env/bin/python"
 ```
 
+You'll also want to make sure that the conda binary is in your environment
+```
+conda activate rmg_env
+conda install conda
+```
+
 
 # Install Necessary Julia Package
 ## Install PyCall
