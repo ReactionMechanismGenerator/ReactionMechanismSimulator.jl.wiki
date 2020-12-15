@@ -57,7 +57,7 @@ Pkg.build("ReactionMechanismSimulator")
 Make sure you have cloned RMS onto your local machine. Please run:
 ```
 import Pkg
-Pkg.develop(RMS_PATH)   # RMS_PATH is the path to which this depository is cloned to
+Pkg.develop(path=RMS_PATH)   # RMS_PATH is the path to which this depository is cloned to
 Pkg.build("ReactionMechanismSimulator")
 ```
 Don't worry about the warnings generated during compiling. If you have no error encountered when you finish all of the steps above, you are very likely to have RMS installed properly.
