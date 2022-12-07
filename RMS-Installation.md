@@ -50,14 +50,14 @@ Pkg.build("DifferentialEquations")
 As described earlier, you may just want to use default functions and did not clone the depository to your local machine. Please run:
 ```
 import Pkg
-Pkg.develop(PackageSpec(url="https://github.com/ReactionMechanismGenerator/ReactionMechanismSimulator.jl"))
+Pkg.develop(Pkg.PackageSpec(url="https://github.com/ReactionMechanismGenerator/ReactionMechanismSimulator.jl"))
 Pkg.build("ReactionMechanismSimulator")
 ```
 ## As a developer
 Make sure you have cloned RMS onto your local machine. Please run:
 ```
 import Pkg
-Pkg.develop(path=RMS_PATH)   # RMS_PATH is the path to which this depository is cloned to
+Pkg.develop(Pkg.PackageSpec(path=RMS_PATH))   # RMS_PATH is the path to which this depository is cloned to
 Pkg.build("ReactionMechanismSimulator")
 ```
 Don't worry about the warnings generated during compiling. If you have no error encountered when you finish all of the steps above, you are very likely to have RMS installed properly.
